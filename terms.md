@@ -1,11 +1,11 @@
 # Terms of Use — SoundBoard Pro Studio
-Last updated: November 8, 2026
+Last updated: December 5, 2026
 
 ## Acceptance
 By downloading or using SoundBoard Pro Studio, you agree to these terms.
   
 ## License
-SoundBoard Pro Studio is licensed to you for personal, non-commercial use. You may not copy, modify, or
+SoundBoard Pro Studio is licensed to you for personal and professional use. You may not copy, modify, or
 distribute the app.
 
 ## In-App Purchases
